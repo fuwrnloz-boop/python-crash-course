@@ -1,6 +1,4 @@
-watchlist = ['eth', 'sol' ,'btc']
-watchlist.append('doge')
-removed = watchlist.pop()
-watchlist.sort()
-print(watchlist)
-print(removed)
+price_range = (60000, 70000)
+for price in price_range:
+    print(price)
+#price_range[0] = 65000
