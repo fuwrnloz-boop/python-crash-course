@@ -1,4 +1,6 @@
-price_range = (60000, 70000)
-for price in price_range:
-    print(price)
-#price_range[0] = 65000
+target_coins = []
+if  target_coins:
+    for coin in target_coins:
+        print(f'準備買入{coin.upper()}')
+else:
+    print('今日無符合條件的買入標的')
